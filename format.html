@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePoint | Smart Healthcare</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+      <a class="brand" href="#" aria-label="CarePoint home">
+        <span class="brand-mark">✚</span>
+        <span>care<span class="brand-light">point</span></span>
+      </a>
+
+      <div class="profile-switch">
+        <label for="roleSelect">VIEW AS</label>
+
+        <select id="roleSelect">
+          <option value="patient">Patient</option>
+          <option value="doctor">Doctor</option>
+          <option value="staff">Reception staff</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+
+      <div class="nav-label">WORKSPACE</div>
+
+      <nav class="nav-list">
+
+        <button class="nav-item active" data-view="dashboard">
+          <span>▦</span> Overview
+        </button>
+
+        <button class="nav-item" data-view="doctors">
+          <span>⌕</span> Find a doctor
+        </button>
+
+        <button class="nav-item" data-view="appointments">
+          <span>▣</span> Appointments
+          <b class="nav-count" id="appointmentCount">2</b>
+        </button>
+
+        <button class="nav-item" data-view="checkups">
+          <span>♡</span> Health checkups
+        </button>
+
+        <button class="nav-item" data-view="records">
+          <span>▤</span> Medical records
+        </button>
+
+      </nav>
+
+      <div class="nav-label management-label">MANAGEMENT</div>
+
+      <nav class="nav-list">
+
+        <button class="nav-item" data-view="team">
+          <span>♧</span> Team & schedules
+        </button>
+
+        <button class="nav-item" data-view="reports">
+          <span>▥</span> Reports
+        </button>
+
+      </nav>
+
+      <!-- Sidebar Bottom -->
+      <div class="sidebar-bottom">
+
+        <div class="help-card">
+          <div class="help-icon">?</div>
+
+          <strong>Need a hand?</strong>
+
+          <p>Our support team is here to help.</p>
+
+          <button id="helpBtn">
+            Get support <span>→</span>
+          </button>
+        </div>
+
+        <div class="user-mini">
+
+          <div class="avatar avatar-blue">BP</div>
+
+          <div>
+            <strong>Bhavesh Patil</strong>
+            <small>Demo account</small>
+          </div>
+
+          <span class="dots">•••</span>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-area">
+
+      <!-- Top Navigation -->
+      <header class="topbar">
+
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">
+          ☰
+        </button>
+
+        <div class="breadcrumb">
+          Workspace <span>/</span>
+          <strong id="crumb">Overview</strong>
+        </div>
+
+        <div class="top-actions">
+
+          <button class="icon-button" title="Notifications" id="notificationBtn">
+            ♧<i></i>
+          </button>
+
+          <div class="top-date" id="todayLabel"></div>
+
+          <div class="avatar avatar-blue">BP</div>
+
+        </div>
+
+      </header>
+
+      <!-- Dynamic Page Content -->
+      <section class="page-content" id="viewRoot">
+        <!-- Content is rendered by script.js -->
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer-note">
+        CarePoint demo interface · Sample data only · Not for real medical use
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        ×
+      </button>
+
+      <div id="modalContent"></div>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
